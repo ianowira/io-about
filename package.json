@@ -1,7 +1,7 @@
 {
   "name": "ian.owira.co.za",
   "version": "1.0.0",
-  "description": "CV of Ian Owira",
+  "description": "Personal site of Ian Owira, product engineer and full-stack developer",
   "main": "dist/index.html",
   "private": true,
   "targets": {
@@ -10,7 +10,7 @@
   "scripts": {
     "parcel:serve": "parcel public/index.html",
     "parcel:build": "parcel build public/index.html",
-    "ncp": "copyfiles ./public/sitemap.xml ./dist/sitemap.xml",
+    "ncp": "copyfiles -f public/sitemap.xml public/robots.txt public/llms.txt dist",
     "clean": "rimraf .parcel-cache .cache dist",
     "start": "pnpm run clean && parcel public/index.html",
     "build": "pnpm run clean && parcel build public/index.html && pnpm run ncp",
@@ -25,6 +25,7 @@
     "@commitlint/cli": "21.2.4",
     "@commitlint/config-conventional": "21.2.4",
     "@parcel/packager-raw-url": "2.16.4",
+    "@parcel/transformer-jsonld": "2.16.4",
     "@parcel/transformer-webmanifest": "2.16.4",
     "@parcel/transformer-xml": "2.16.4",
     "@tailwindcss/postcss": "^4.3.5",

@@ -1,0 +1,35 @@
+# Ian Owira
+
+> Ian Owira is a product engineer and full-stack developer based in Southern Africa. Ian takes software from a project brief to a live production deployment (solutions architecture, front-end, back-end, mobile, databases, testing and CI/CD) with a strong background in eCommerce and AI-enabled engineering.
+
+## Profile
+
+- Role: Product Engineer / Full-Stack Developer
+- Location: Southern Africa (UTC+2)
+- Focus: end-to-end feature delivery, solutions architecture, eCommerce, AI-assisted engineering
+- Background: started as a graphic designer for a self-founded clothing brand, I Am Nameless Clothing Co. (IAN), then moved into software engineering
+
+## What Ian does
+
+- Solutions architecture: turns business problems into technical plans; defines scope, constraints and acceptance criteria; weighs trade-offs; designs for security, scale and maintainability
+- Full-stack delivery: owns features from discovery to production across front end, back end, database, integrations, tests and deployment
+- eCommerce: Shopify (custom themes, Liquid, apps, headless storefronts), WordPress/WooCommerce, Laravel, Ruby on Rails and headless Next.js stores, payment and fulfilment integrations
+- Mobile: React Native (Expo), native device APIs, App Store and Google Play releases
+- DevOps: GitHub Actions CI/CD, Docker, zero-downtime deployments, infrastructure-as-code (Terraform, CDK)
+- AI-enabled engineering: AI for architecture review, first-draft code, test scaffolding and edge-case discovery, with all output reviewed and tested
+
+## Tech stack
+
+- Front end: Next.js, React, TypeScript, HTML5, CSS3, Tailwind CSS
+- Back end: Node.js, Nest.js, Laravel, PHP, Ruby, Ruby on Rails, WordPress, Python
+- eCommerce: Shopify, WooCommerce, headless commerce
+- Mobile: React Native, Expo
+- Data: PostgreSQL, MySQL, MongoDB, Redis, Prisma, Eloquent, ActiveRecord, TypeORM
+- Cloud: AWS (EC2, S3, RDS, Lambda, CloudFront), Cloudflare (DNS, CDN, WAF, Workers, Pages), Google Cloud, Azure, Docker, Nginx, Apache
+- Delivery: GitHub Actions, Terraform, AWS CDK
+
+## Links
+
+- [Website](https://ian.owira.co.za/): profile, services, tech stack and FAQ
+- [LinkedIn](https://linkedin.com/in/ian-owira): work history and contact (preferred contact channel)
+- [GitHub](https://github.com/ianowira): code samples and open-source work
