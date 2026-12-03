@@ -1,6 +1,6 @@
 {
   "name": "ian.owira.co.za",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Personal site of Ian Owira, product engineer and full-stack developer",
   "main": "dist/index.html",
   "private": true,
