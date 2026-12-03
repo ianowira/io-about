@@ -40,4 +40,8 @@ document.addEventListener("DOMContentLoaded", () => {
   
   // go go go!
   tw.type();
+
+  // keep the copyright year fresh without editing HTML every January
+  const year = document.getElementById("year");
+  if (year) year.textContent = String(new Date().getFullYear());
 });

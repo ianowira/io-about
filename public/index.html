@@ -1,122 +1,406 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-ZA">
   <head>
-    <!-- My awesome webpage starts here!! -->
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <title>Ian Owira's Homepage</title>
-    <meta name="description" content="An all things internet enthusiast. A Full stack web developer based from Durban - South Africa">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ian Owira | Product Engineer &amp; Full-Stack Developer, Southern Africa</title>
+    <meta name="description" content="Ian Owira is a product engineer and full-stack developer based in Southern Africa. Ian takes software from project brief to production: architecture, Next.js, React, Nest.js, Laravel, Ruby on Rails, React Native, Shopify, AWS, Cloudflare and CI/CD, with an eCommerce focus.">
+    <meta name="author" content="Ian Owira">
+    <link rel="canonical" href="https://ian.owira.co.za/">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+
+    <!-- Open Graph / social previews -->
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://ian.owira.co.za/">
+    <meta property="og:title" content="Ian Owira | Product Engineer &amp; Full-Stack Developer">
+    <meta property="og:description" content="From project brief to production. Solutions architecture, full-stack delivery and AI-enabled engineering, based in Southern Africa.">
+    <meta property="og:locale" content="en_ZA">
+    <meta property="profile:first_name" content="Ian">
+    <meta property="profile:last_name" content="Owira">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Ian Owira | Product Engineer &amp; Full-Stack Developer">
+    <meta name="twitter:description" content="From project brief to production. Solutions architecture, full-stack delivery and AI-enabled engineering.">
+
     <link rel="apple-touch-icon" sizes="180x180" href="../resources/images/favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../resources/images/favicon/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="../resources/images/favicon/favicon-16x16.png">
     <link rel="manifest" href="./site.webmanifest">
-    
-    <!-- Importing my script, hope it doesn't break everything -->
+
+    <!-- Structured data: tells search and answer engines who this page is about -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://ian.owira.co.za/#website",
+          "url": "https://ian.owira.co.za/",
+          "name": "Ian Owira",
+          "inLanguage": "en-ZA",
+          "publisher": { "@id": "https://ian.owira.co.za/#ian" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://ian.owira.co.za/#profile",
+          "url": "https://ian.owira.co.za/",
+          "name": "Ian Owira, Product Engineer & Full-Stack Developer",
+          "isPartOf": { "@id": "https://ian.owira.co.za/#website" },
+          "mainEntity": { "@id": "https://ian.owira.co.za/#ian" },
+          "dateModified": "2026-12-03"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://ian.owira.co.za/#ian",
+          "name": "Ian Owira",
+          "givenName": "Ian",
+          "familyName": "Owira",
+          "url": "https://ian.owira.co.za/",
+          "jobTitle": "Product Engineer",
+          "description": "Product engineer and full-stack developer who takes software from project brief to production, with a focus on eCommerce, solutions architecture and AI-enabled engineering.",
+          "homeLocation": { "@type": "Place", "name": "Southern Africa" },
+          "sameAs": [
+            "https://linkedin.com/in/ian-owira",
+            "https://github.com/ianowira"
+          ],
+          "knowsAbout": [
+            "Product engineering",
+            "Full-stack web development",
+            "Solutions architecture",
+            "eCommerce development",
+            "Shopify",
+            "Shopify Liquid",
+            "Shopify apps",
+            "AI-assisted software engineering",
+            "Next.js",
+            "React",
+            "React Native",
+            "TypeScript",
+            "Tailwind CSS",
+            "Node.js",
+            "Nest.js",
+            "Laravel",
+            "Ruby",
+            "Ruby on Rails",
+            "PHP",
+            "WordPress",
+            "WooCommerce",
+            "Python",
+            "PostgreSQL",
+            "MySQL",
+            "MongoDB",
+            "Redis",
+            "Prisma",
+            "Amazon Web Services",
+            "Cloudflare",
+            "Docker",
+            "Nginx",
+            "GitHub Actions",
+            "Terraform",
+            "CI/CD",
+            "Graphic design"
+          ],
+          "hasOccupation": {
+            "@type": "Occupation",
+            "name": "Product Engineer",
+            "occupationLocation": { "@type": "Place", "name": "Southern Africa" },
+            "skills": "Solutions architecture, full-stack feature delivery, front-end and back-end development, mobile development, database design, cloud infrastructure, CI/CD, automated testing, performance optimisation, application security, AI-enabled engineering"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://ian.owira.co.za/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Who is Ian Owira?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Ian Owira is a product engineer and full-stack developer based in Southern Africa. Ian takes software from a project brief to a live production deployment, covering architecture, front-end, back-end, mobile, databases, testing and CI/CD, with a strong background in eCommerce." }
+            },
+            {
+              "@type": "Question",
+              "name": "What does a product engineer do?",
+              "acceptedAnswer": { "@type": "Answer", "text": "A product engineer owns a feature or product end-to-end, not just a slice of code. That means clarifying the business problem, defining scope and acceptance criteria, designing the architecture, building across the stack, testing, deploying and monitoring the result in production." }
+            },
+            {
+              "@type": "Question",
+              "name": "What technologies does Ian Owira work with?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Ian works with Next.js, React, React Native, TypeScript and Tailwind CSS on the front end; Node.js, Nest.js, Laravel, PHP, Ruby, Ruby on Rails and Python on the back end; Shopify, WordPress and WooCommerce for eCommerce; PostgreSQL, MySQL, MongoDB and Redis for data; and AWS, Cloudflare, Docker, Nginx, GitHub Actions and Terraform for infrastructure and delivery." }
+            },
+            {
+              "@type": "Question",
+              "name": "Can Ian Owira deliver a project from brief to production independently?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Yes. Ian can take a project brief, ask the right questions, define the architecture, build the solution across the stack and ship it to production with tests and documentation, working solo or as part of a small, empowered team." }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Ian Owira use AI in software development?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Yes. Ian uses AI as a thinking partner for architecture, for first-draft code and test scaffolding, and for finding edge cases and coverage gaps. Every AI-generated output is reviewed, tested and refactored; the accountability for the code stays with the engineer." }
+            },
+            {
+              "@type": "Question",
+              "name": "What industries has Ian Owira worked in?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Ian has focused largely on eCommerce, building reliable and scalable online stores on platforms such as Shopify and WooCommerce, and the integrations behind them. Ian started out as a graphic designer for a self-founded clothing brand, I Am Nameless Clothing Co., before moving into software engineering." }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I contact or hire Ian Owira?",
+              "acceptedAnswer": { "@type": "Answer", "text": "The best way to reach Ian Owira is through LinkedIn at linkedin.com/in/ian-owira. Code samples and open-source work are on GitHub at github.com/ianowira." }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
     <script type="module" src="../app.ts"></script>
-    
-    <style>
-      /* CSS is so hard why doesn't my text center easily??? */
-      body {
-        background-color: #C0C0C0;
-        color: #000000;
-        font-family: "Times New Roman", Times, serif;
-      }
-      /* Links! So cool!! */
+
+    <!--
+      Two stylesheets on purpose:
+      1. media="screen": tiny, Netscape 4 safe (colours and fonts only).
+      2. media="all": everything modern. Netscape 4 ignores media="all",
+         so it never sees CSS it would mangle.
+      Core layout lives in HTML attributes (bgcolor, cellpadding, align)
+      so 1990s browsers still get the full retro look.
+    -->
+    <style type="text/css" media="screen">
+      body { color: #000000; background-color: #C0C0C0; font-family: "Times New Roman", Times, serif; }
+      h1 { font-family: "Comic Sans MS", cursive, sans-serif; color: #FFFFFF; }
+      h2 { font-family: Arial, Helvetica, sans-serif; color: #000080; }
+      h3 { font-family: Arial, Helvetica, sans-serif; }
+      .tagline { color: #FFFFFF; }
+      .stack-table th { color: #FFFFFF; }
+      #greeting { color: #FF0000; font-family: "Courier New", Courier, monospace; }
+    </style>
+    <style type="text/css" media="all">
+      *, *::before, *::after { box-sizing: border-box; }
+      body { margin: 0; padding: 16px; }
       a:link { color: #0000FF; text-decoration: underline; }
       a:visited { color: #800080; }
       a:active { color: #FF0000; }
-      
-      .container {
-        width: 800px;
+      a:focus-visible { outline: 2px dotted #000080; outline-offset: 2px; }
+
+      /* Layout tables become plain blocks in modern browsers */
+      table.box, table.box > tbody, table.box > tbody > tr, table.box > tbody > tr > td { display: block; width: 100%; }
+
+      table.container {
+        max-width: 800px;
         margin: 0 auto;
         background-color: #FFFFFF;
         border: 4px outset #C0C0C0;
-        padding: 20px;
       }
-      .header-box {
-        text-align: center;
-        border: 4px inset #C0C0C0;
-        background-color: #000080;
-        color: #FFFFFF;
-        padding: 10px;
-        margin-bottom: 20px;
-      }
-      /* Comic Sans is the best font ever made dont @ me */
-      h1 { font-family: "Comic Sans MS", cursive, sans-serif; }
-      
-      .nav-table {
-        width: 100%;
-        border-collapse: collapse;
-      }
+      table.container > tbody > tr > td { padding: 20px; }
+
+      .header-box { border: 4px inset #C0C0C0; background-color: #000080; color: #FFFFFF; margin-bottom: 20px; }
+      .header-box > tbody > tr > td { padding: 10px; text-align: center; }
+      .header-box h1 { margin: 0.25em 0; font-size: clamp(1.5rem, 5vw, 2.2rem); }
+      .header-box .tagline { margin: 0; font-size: 1.05rem; }
+      .header-box marquee { font-family: "Courier New", Courier, monospace; color: #FFFF00; }
+
+      .portrait { border: 2px solid #000; margin-bottom: 16px; }
+
+      .nav-table { width: 100%; border-collapse: collapse; border: 0; }
       .nav-table td {
         border: 2px outset #C0C0C0;
         background-color: #C0C0C0;
         text-align: center;
-        padding: 5px;
+        padding: 6px;
         font-weight: bold;
       }
-      hr {
-        border: 0;
-        height: 2px;
-        background-color: #808080;
-        color: #808080;
+
+      hr { border: 0; height: 2px; background-color: #808080; margin: 24px 0; }
+
+      .content { font-size: 18px; line-height: 1.55; }
+      .content h2 { border-bottom: 2px solid #000080; padding-bottom: 2px; margin-top: 1.6em; }
+      .content h3 { margin-bottom: 0.2em; }
+      .content h3 + p { margin-top: 0.2em; }
+      #greeting { min-height: 1.4em; }
+      #greeting::after { content: "_"; animation: blink 1s step-end infinite; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+      .lede { font-size: 1.15em; }
+
+      .stack-table { width: 100%; border-collapse: collapse; font-size: 16px; border: 0; }
+      .stack-table th, .stack-table td { border: 2px inset #C0C0C0; padding: 8px; text-align: left; vertical-align: top; }
+      .stack-table th { background-color: #000080; width: 30%; }
+
+      .faq dt { font-weight: bold; margin-top: 1em; }
+      .faq dd { margin: 0.25em 0 0 0; }
+
+      .cta { border: 4px ridge #C0C0C0; background-color: #FFFFCC; }
+      .cta > tbody > tr > td { padding: 12px 16px; text-align: center; }
+
+      @media (max-width: 560px) {
+        body { padding: 8px; }
+        table.container > tbody > tr > td { padding: 12px; }
+        .content { font-size: 17px; }
+        .nav-table td { display: block; }
+        .stack-table th, .stack-table td { display: block; width: 100%; }
       }
-      .content { font-size: 18px; line-height: 1.5; }
     </style>
   </head>
-  <body>
-    <!-- THE MAIN WRAPPER THINGY -->
-    <div class="container">
-      
-      <div class="header-box">
-        <!-- I just figured out how to do this, MARQUEE IS AWESOME! -->
-        <marquee scrollamount="5"><h1>Welcome to Ian Owira's Official Homepage!!!</h1></marquee>
-      </div>
+  <body bgcolor="#C0C0C0" text="#000000" link="#0000FF" vlink="#800080" alink="#FF0000">
+    <table class="container box" width="800" align="center" cellpadding="20" cellspacing="0" border="0" bgcolor="#FFFFFF"><tr><td>
 
-      <!-- Centering images is literally impossible without this tag -->
-      <center>
-        <img src="../resources/images/io-head-80x80.png" alt="Ian's head" border="2">
-      </center>
-      <br>
+      <header>
+      <table class="header-box box" width="100%" cellpadding="10" cellspacing="0" border="0" bgcolor="#000080"><tr><td align="center">
+        <h1>Ian Owira</h1>
+        <p class="tagline"><strong>Product Engineer &amp; Full-Stack Developer</strong> &middot; Southern Africa</p>
+        <marquee scrollamount="5" aria-hidden="true">*** From project brief to production *** Now accepting interesting problems ***</marquee>
+      </td></tr></table>
+      </header>
 
-      <!-- Tables make the best layouts, div is overrated -->
-      <table class="nav-table">
-        <tr>
-          <td><a href="#about">About Me</a></td>
-          <td><a href="https://linkedin.com/in/ian-owira" target="_blank">My LinkedIn</a></td>
-          <td><a href="https://github.com/ianowira" target="_blank">My GitHub</a></td>
-        </tr>
-      </table>
+      <div align="center"><img class="portrait" src="../resources/images/io-head-80x80.png" alt="Portrait of Ian Owira" width="80" height="80" border="0"></div>
+
+      <nav aria-label="Main">
+        <table class="nav-table" role="presentation" width="100%" cellpadding="6" cellspacing="2" border="1" bgcolor="#C0C0C0">
+          <tr>
+            <td align="center"><b><a href="#about">About</a></b></td>
+            <td align="center"><b><a href="#services">What I Do</a></b></td>
+            <td align="center"><b><a href="#stack">Tech Stack</a></b></td>
+            <td align="center"><b><a href="#faq">FAQ</a></b></td>
+            <td align="center"><b><a href="#contact">Contact</a></b></td>
+          </tr>
+        </table>
+      </nav>
 
       <hr>
 
-      <!-- All my text goes here -->
-      <div class="content" id="about">
-        <!-- The JS puts the greeting here I think -->
-        <h3 id="greeting" style="color: #FF0000;"></h3>
-        <p>
-          I am a <b>full-stack software engineer</b> and an <i>all-things-internet enthusiast</i>. Over the past few years, I have focused on the eCommerce industry, delivering reliable and scalable solutions for online stores.
-        </p>
-        <p>
-          My career began as a graphic designer, where I harnessed my creativity to design and print for my brand at the time, <u>I Am Nameless (IAN)</u>. It didn't take long for me to realize the importance of having an online presence, which steered me toward a career in software engineering.
-        </p>
-        <p>
-          While there isn't a single technology stack that defines me as an expert, I am passionate about exploring various technologies and contributing to the internet in meaningful ways.
-        </p>
-        <center>
-          <p style="font-family: Courier New, Courier, monospace;">
-            <b>Cheers =)</b>
+      <main class="content">
+        <a name="about"></a>
+        <section id="about" aria-labelledby="about-heading">
+          <p id="greeting" aria-hidden="true"></p>
+          <h2 id="about-heading">About Ian Owira</h2>
+          <p class="lede">
+            I'm <strong>Ian Owira</strong>, a <strong>product engineer and full-stack developer</strong> based in Southern Africa.
+            Hand me a project brief and I'll turn it into working software in production: I scope it, design the architecture, build across the stack, test it and ship it.
           </p>
-        </center>
-      </div>
+          <p>
+            I've spent most of my career in <strong>eCommerce</strong>, building reliable, scalable online stores and the integrations, APIs and infrastructure behind them.
+            I work best in small, empowered teams that own outcomes end-to-end, and I bring <em>agency and urgency</em> to every project.
+          </p>
+          <p>
+            My career began in <strong>graphic design</strong>, creating and printing for my own clothing brand, <em>I Am Nameless Clothing Co.</em> (IAN).
+            Building its online presence pulled me into software engineering, and I still care about design and user experience as much as clean back-end code.
+          </p>
+        </section>
+
+        <a name="services"></a>
+        <section id="services" aria-labelledby="services-heading">
+          <h2 id="services-heading">What I Do</h2>
+
+          <h3>Solutions architecture</h3>
+          <p>
+            I translate business problems into practical technical plans. I define scope, constraints and acceptance criteria, then pick tools, frameworks and data models that fit the problem, not just the ones I happen to know.
+            I weigh trade-offs, design for security, scale and maintainability from day one, and raise risks early with a plan to mitigate them.
+          </p>
+
+          <h3>Full-stack feature delivery</h3>
+          <p>
+            I own features from discovery to production: front end, back end, database, integrations, tests and deployment.
+            I break work into small increments that can ship on their own, and I hand over clean documentation so nobody depends on one person's knowledge.
+          </p>
+
+          <h3>eCommerce engineering</h3>
+          <p>
+            I build and scale online stores on Shopify (custom themes, Liquid, apps and headless storefronts), WordPress and WooCommerce, Laravel, Ruby on Rails and headless Next.js, including payment, fulfilment and third-party integrations.
+          </p>
+
+          <h3>Mobile apps</h3>
+          <p>
+            I build React Native apps with Expo or the bare workflow, using native device APIs and shipping to the App Store and Google Play, sharing code with the web where it makes sense.
+          </p>
+
+          <h3>DevOps, performance &amp; security</h3>
+          <p>
+            I set up CI/CD with GitHub Actions, Docker-based environments and zero-downtime deployments with rollback plans.
+            I measure before I optimise (load times, query efficiency, caching), and I apply OWASP-aware security practices by default.
+          </p>
+
+          <h3>AI-enabled engineering</h3>
+          <p>
+            I use AI as a productivity multiplier: a thinking partner for architecture, a fast first draft for boilerplate and test scaffolding, and a second pair of eyes for edge cases and coverage gaps.
+            I review, test and refactor everything it produces, and I stay accountable for the output.
+          </p>
+        </section>
+
+        <a name="stack"></a>
+        <section id="stack" aria-labelledby="stack-heading">
+          <h2 id="stack-heading">Tech Stack</h2>
+          <table class="stack-table" width="100%" border="1" cellpadding="8" cellspacing="0" summary="Technologies Ian Owira works with, by area">
+            <tbody>
+              <tr><th scope="row" bgcolor="#000080" align="left" valign="top" width="30%">Front end</th><td valign="top">Next.js (App Router, SSR, SSG, ISR), React, TypeScript, HTML5, CSS3, Tailwind CSS</td></tr>
+              <tr><th scope="row" bgcolor="#000080" align="left" valign="top" width="30%">Back end</th><td valign="top">Node.js, Nest.js, Laravel, PHP, Ruby, Ruby on Rails, WordPress (custom themes &amp; plugins, REST API), Python</td></tr>
+              <tr><th scope="row" bgcolor="#000080" align="left" valign="top" width="30%">eCommerce</th><td valign="top">Shopify (themes, Liquid, apps, Storefront API), WooCommerce, headless commerce, payment &amp; fulfilment integrations</td></tr>
+              <tr><th scope="row" bgcolor="#000080" align="left" valign="top" width="30%">Mobile</th><td valign="top">React Native, Expo, native device APIs, App Store &amp; Google Play deployment</td></tr>
+              <tr><th scope="row" bgcolor="#000080" align="left" valign="top" width="30%">Databases</th><td valign="top">PostgreSQL, MySQL, MongoDB, Redis, Prisma, Eloquent, ActiveRecord, TypeORM; schema design, indexing, query optimisation</td></tr>
+              <tr><th scope="row" bgcolor="#000080" align="left" valign="top" width="30%">Cloud &amp; infrastructure</th><td valign="top">AWS (EC2, S3, RDS, Lambda, CloudFront), Cloudflare (DNS, CDN, WAF, Workers, Pages), Google Cloud, Azure, Docker, Docker Compose, Nginx, Apache</td></tr>
+              <tr><th scope="row" bgcolor="#000080" align="left" valign="top" width="30%">DevOps &amp; CI/CD</th><td valign="top">GitHub Actions, Terraform, AWS CDK, staging &amp; production environments, zero-downtime deploys</td></tr>
+              <tr><th scope="row" bgcolor="#000080" align="left" valign="top" width="30%">Quality</th><td valign="top">Unit, integration &amp; end-to-end testing, code review, SOLID principles, AI-assisted test generation</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <a name="approach"></a>
+        <section id="approach" aria-labelledby="approach-heading">
+          <h2 id="approach-heading">How I Work</h2>
+          <ul>
+            <li><strong>Plan before building.</strong> I understand the problem, the constraints and the acceptance criteria first.</li>
+            <li><strong>Prefer simplicity.</strong> The best code is often the least code.</li>
+            <li><strong>Solve before you build.</strong> I diagnose the real problem and choose the right approach, not the easiest one.</li>
+            <li><strong>Test relentlessly.</strong> Automated tests are the proof a feature works.</li>
+            <li><strong>Communicate constantly.</strong> With teammates, stakeholders and my future self, through code and docs.</li>
+            <li><strong>Treat failure as data.</strong> Ship, learn, iterate.</li>
+            <li><strong>Grow the team.</strong> I share knowledge, mentor peers and leave codebases better than I found them.</li>
+          </ul>
+        </section>
+
+        <a name="faq"></a>
+        <section id="faq" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+          <dl class="faq">
+            <dt>Who is Ian Owira?</dt>
+            <dd>Ian Owira is a product engineer and full-stack developer based in Southern Africa. Ian takes software from a project brief to a live production deployment, covering architecture, front-end, back-end, mobile, databases, testing and CI/CD, with a strong background in eCommerce.</dd>
+
+            <dt>What does a product engineer do?</dt>
+            <dd>A product engineer owns a feature or product end-to-end, not just a slice of code. That means clarifying the business problem, defining scope and acceptance criteria, designing the architecture, building across the stack, testing, deploying and monitoring the result in production.</dd>
+
+            <dt>What technologies does Ian Owira work with?</dt>
+            <dd>Ian works with Next.js, React, React Native, TypeScript and Tailwind CSS on the front end; Node.js, Nest.js, Laravel, PHP, Ruby, Ruby on Rails and Python on the back end; Shopify, WordPress and WooCommerce for eCommerce; PostgreSQL, MySQL, MongoDB and Redis for data; and AWS, Cloudflare, Docker, Nginx, GitHub Actions and Terraform for infrastructure and delivery.</dd>
+
+            <dt>Can Ian Owira deliver a project from brief to production independently?</dt>
+            <dd>Yes. Ian can take a project brief, ask the right questions, define the architecture, build the solution across the stack and ship it to production with tests and documentation, working solo or as part of a small, empowered team.</dd>
+
+            <dt>Does Ian Owira use AI in software development?</dt>
+            <dd>Yes. Ian uses AI as a thinking partner for architecture, for first-draft code and test scaffolding, and for finding edge cases and coverage gaps. Every AI-generated output is reviewed, tested and refactored; the accountability for the code stays with the engineer.</dd>
+
+            <dt>What industries has Ian Owira worked in?</dt>
+            <dd>Ian has focused largely on eCommerce, building reliable and scalable online stores on platforms such as Shopify and WooCommerce, and the integrations behind them. Ian started out as a graphic designer for a self-founded clothing brand, I Am Nameless Clothing Co., before moving into software engineering.</dd>
+
+            <dt>How do I contact or hire Ian Owira?</dt>
+            <dd>The best way to reach Ian Owira is through LinkedIn at <a href="https://linkedin.com/in/ian-owira">linkedin.com/in/ian-owira</a>. Code samples and open-source work are on GitHub at <a href="https://github.com/ianowira">github.com/ianowira</a>.</dd>
+          </dl>
+        </section>
+
+        <a name="contact"></a>
+        <section id="contact" aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Let's Build Something</h2>
+          <table class="cta box" width="100%" cellpadding="12" cellspacing="0" border="1" bgcolor="#FFFFCC"><tr><td align="center">
+            <p>Have a brief, a messy problem or a product that needs to ship? I'd like to hear about it.</p>
+            <p>
+              <a href="https://linkedin.com/in/ian-owira" rel="me noopener" target="_blank">Message me on LinkedIn</a>
+              &nbsp;|&nbsp;
+              <a href="https://github.com/ianowira" rel="me noopener" target="_blank">See my code on GitHub</a>
+            </p>
+          </td></tr></table>
+        </section>
+      </main>
 
       <hr>
 
-      <!-- footer zone -->
-      <center>
-        <small>Best viewed in Netscape Navigator 4.0 or Internet Explorer 4.0 at 800x600 resolution.</small><br>
-        <small><i>Copyright &copy; 1998 Ian Owira - DO NOT STEAL MY CODE PLS</i></small>
-      </center>
-    </div>
+      <footer>
+        <div align="center">
+        <small>Best viewed in Netscape Navigator 4.0 at 800x600 resolution, or any modern browser.</small><br>
+        <small><i>&copy; 1998-<span id="year">2026</span> Ian Owira. Hand-coded with love and a suspicious amount of &lt;table&gt;.</i></small>
+        </div>
+      </footer>
+    </td></tr></table>
   </body>
 </html>
