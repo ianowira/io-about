@@ -13,15 +13,28 @@ const pkg = JSON.parse(read('package.json'));
 
 const SITE = 'https://ian.owira.co.za/';
 
+// Apply a removal until the string stops changing, so nested or overlapping
+// fragments (e.g. "<scr<script>ipt>") cannot reassemble into markup.
+const removeAll = (s, pattern) => {
+  let prev;
+  do {
+    prev = s;
+    s = s.replace(pattern, '');
+  } while (s !== prev);
+  return s;
+};
+
+const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', nbsp: ' ' };
+
 const decode = (s) =>
-  s
-    .replace(/<[^>]+>/g, '')
-    .replace(/&amp;/g, '&')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&nbsp;/g, ' ')
+  removeAll(s, /<[^>]*>/g)
+    .replace(/[<>]/g, '')
+    // Decode entities in a single pass so "&amp;lt;" becomes "&lt;", not "<".
+    .replace(/&(amp|lt|gt|quot|nbsp);/g, (_, name) => ENTITIES[name])
     .replace(/\s+/g, ' ')
     .trim();
+
+const stripScriptsAndStyles = (s) => removeAll(s, /<(script|style)\b[\s\S]*?<\/\1\s*>/gi);
 
 const jsonLd = () => {
   const match = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
@@ -114,7 +127,7 @@ describe('content', () => {
   });
 
   test('uses no gendered pronouns for Ian', () => {
-    const text = decode(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ''));
+    const text = decode(stripScriptsAndStyles(html));
     expect(text).not.toMatch(/\b(he|him|his)\b/i);
     expect(JSON.stringify(jsonLd())).not.toMatch(/\b(he|him|his)\b/i);
   });
