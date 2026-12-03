@@ -131,8 +131,10 @@ describe('Netscape Navigator 4 compatibility', () => {
     expect(html).not.toMatch(/[^\x00-\x7F]/);
   });
 
-  test('uses only entities NS4 understands', () => {
-    const allowed = new Set(['amp', 'lt', 'gt', 'quot', 'nbsp', 'copy', 'middot']);
+  // Parcel's minifier decodes named entities like &copy; into raw UTF-8, so
+  // only entities that stay ASCII after minification are allowed.
+  test('uses only entities that survive minification as ASCII', () => {
+    const allowed = new Set(['amp', 'lt', 'gt', 'quot', 'nbsp']);
     const used = [...html.matchAll(/&([a-z]+);/g)].map((m) => m[1]);
     expect(used.filter((e) => !allowed.has(e))).toEqual([]);
   });
